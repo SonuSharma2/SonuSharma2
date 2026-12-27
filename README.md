@@ -17,6 +17,7 @@
   <p>
     <a href="https://sonusharma.com.np/"><img src="https://img.shields.io/badge/Website-sonusharma.com.np-C6F432?style=for-the-badge" alt="Sonu Sharma, QA Analyst portfolio website" /></a>
     <a href="https://www.linkedin.com/in/sonu-sharmaa/"><img src="https://img.shields.io/badge/LinkedIn-sonu--sharmaa-0A66C2?style=for-the-badge" alt="Sonu Sharma on LinkedIn" /></a>
+    <a href="https://www.instagram.com/____sonu01____/"><img src="https://img.shields.io/badge/Instagram-________sonu01________-E4405F?style=for-the-badge" alt="Sonu Sharma on Instagram" /></a>
     <a href="mailto:sonushar059@gmail.com"><img src="https://img.shields.io/badge/Email-sonushar059%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://github.com/SonuSharma2"><img src="https://img.shields.io/badge/GitHub-SonuSharma2-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://github.com/SonuSharma2/SauceDemo-Automation"><img src="https://img.shields.io/badge/Project-SauceDemo--Automation-38BDF8?style=for-the-badge&logo=selenium&logoColor=white" alt="SauceDemo Automation" /></a>
